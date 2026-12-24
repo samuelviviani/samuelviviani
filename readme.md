@@ -9,7 +9,6 @@ and exploring software engineering, cybersecurity, artificial intelligence
 and server infrastructure.
 
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/samuviviani)
-[![TikTok](https://img.shields.io/badge/TikTok-000000?style=flat-square&logo=tiktok&logoColor=white)](https://tiktok.com/@samuviviani)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:hello@samuelviviani.com)
 
 ## Tech Stack
