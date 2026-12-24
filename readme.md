@@ -1,6 +1,6 @@
 # Samuel Viviani
 
-**High School Student | Italy**
+**Student, Italy**
 
 I'm a high school student passionate about computer science and technology.
 
