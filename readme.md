@@ -1,14 +1,13 @@
 # Samuel Viviani
 
-**Web Developer & Software Developer | Italy**
+**High School Student | Italy**
 
-I develop modern websites, web applications and software 
-solutions, with a focus on performance, security and usability.
+I'm a high school student passionate about computer science and technology.
 
-I'm interested in software engineering, cybersecurity,
-artificial intelligence and server infrastructure.
+I enjoy building personal projects, experimenting with new technologies,
+and exploring software engineering, cybersecurity, artificial intelligence
+and server infrastructure.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-18181B?style=flat-square&logo=vercel&logoColor=white)](https://samuelviviani.com)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/samuviviani)
 [![TikTok](https://img.shields.io/badge/TikTok-000000?style=flat-square&logo=tiktok&logoColor=white)](https://tiktok.com/@samuviviani)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:hello@samuelviviani.com)
@@ -61,8 +60,8 @@ artificial intelligence and server infrastructure.
 
 | Project | Description |
 | :--- | :--- |
-| [Erebor](https://github.com/samuelviviani/erebor) | Cryptocurrency mining and remote device management software. |
-| [Personal Portfolio](https://samuelviviani.com) | My personal website, projects and professional services. |
+| [Erebor](https://github.com/samuelviviani/erebor) | GPU mining software designed to make cryptocurrency mining accessible. |
+| [Personal Portfolio](https://samuelviviani.com) | My personal website showcasing my projects, interests and experience. |
 | [Marcello Tuccillo](https://marcellotuccillo.com) | Physiotherapy website with appointment booking and administration. |
 | [Elena Bonciarelli](https://elenabonciarelli.com) | Professional psychology website with booking and content management. |
 | Digital Whiteboard | Interactive digital whiteboard designed for school lessons. |
