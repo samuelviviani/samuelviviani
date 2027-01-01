@@ -34,23 +34,15 @@ Earn crypto with your GPU. It picks the coin, runs verified miners and shows wha
 </td>
 <td width="50%" valign="top">
 
-### Swimside
+### [samuelviviani.com](https://samuelviviani.com)
 
-Swim without reading the clock. An iPhone on the pool deck guides you with color, sound and voice.
+What I build, what I break and what I learn along the way.
 
-<sub>Swift · SwiftUI · Vision · in development</sub>
+<sub>Next.js · React · TypeScript</sub>
 
 </td>
 </tr>
 </table>
-
-<br>
-
-## Made for clients.
-
-**[Eureka!](https://eurekaripetizioni.it)** · Website and WhatsApp assistant for a tutoring association  
-**[FisioSuMa](https://marcellotuccillo.com)** · Website, online booking and practice admin  
-**[Il Giardino di Psiche](https://elenabonciarelli.com)** · Website and online booking for a psychology practice
 
 <br>
 
