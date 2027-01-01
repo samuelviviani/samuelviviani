@@ -1,74 +1,62 @@
-# Samuel Viviani
+<div align="center">
 
-**Student, Italy**
+<h1>Samuel Viviani</h1>
 
-I'm a high school student passionate about computer science and technology.
+<h3>I build software I would want to use.</h3>
 
-I enjoy building personal projects, experimenting with new technologies,
-and exploring software engineering, cybersecurity, artificial intelligence
-and server infrastructure.
+<p>
+High school student in Italy. I design and develop apps, websites<br>
+and the servers behind them.
+</p>
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/samuviviani)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:hello@samuelviviani.com)
+<p>
+<a href="https://samuelviviani.com"><b>Website</b></a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="mailto:hello@samuelviviani.com"><b>Email</b></a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://instagram.com/samuviviani"><b>Instagram</b></a>
+</p>
 
-## Tech Stack
+</div>
 
-### Languages
+<br>
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### Frameworks & Libraries
+### [Erebor](https://github.com/samuelviviani/erebor)
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+Earn crypto with your GPU. It picks the coin, runs verified miners and shows what is left after electricity.
 
-### Databases
+<sub>Rust · Tauri · React</sub>
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+</td>
+<td width="50%" valign="top">
 
-### Infrastructure & DevOps
+### Swimside
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![OVHcloud](https://img.shields.io/badge/OVHcloud-123F6D?style=flat-square&logo=ovh&logoColor=white)
+Swim without reading the clock. An iPhone on the pool deck guides you with color, sound and voice.
 
-### Development Tools
+<sub>Swift · SwiftUI · Vision · in development</sub>
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+</td>
+</tr>
+</table>
 
-## Featured Projects
+<br>
 
-| Project | Description |
-| :--- | :--- |
-| [Erebor](https://github.com/samuelviviani/erebor) | GPU mining software designed to make cryptocurrency mining accessible. |
-| [Personal Portfolio](https://samuelviviani.com) | My personal website showcasing my projects, interests and experience. |
-| [Marcello Tuccillo](https://marcellotuccillo.com) | Physiotherapy website with appointment booking and administration. |
-| [Elena Bonciarelli](https://elenabonciarelli.com) | Professional psychology website with booking and content management. |
-| Digital Whiteboard | Interactive digital whiteboard designed for school lessons. |
+## Made for clients.
 
-## GitHub Activity
+**[Eureka!](https://eurekaripetizioni.it)** · Website and WhatsApp assistant for a tutoring association  
+**[FisioSuMa](https://marcellotuccillo.com)** · Website, online booking and practice admin  
+**[Il Giardino di Psiche](https://elenabonciarelli.com)** · Website and online booking for a psychology practice
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=samuelviviani&theme=github-dark-blue&hide_border=true)
+<br>
 
----
+## What I work with.
 
-![Profile Views](https://komarev.com/ghpvc/?username=samuelviviani&style=flat-square&color=555555)
+**Apps** · Swift, SwiftUI, Rust, Tauri  
+**Web** · TypeScript, React, Next.js, Tailwind CSS  
+**Backend** · Python, FastAPI, PostgreSQL, SQLite  
+**Servers** · Linux, Docker, Nginx, Cloudflare, Vercel
